@@ -5,6 +5,57 @@ app_description = "Seravelle handmade soaps and candles"
 app_email = "selciya.k2005@gmail.com"
 app_license = "mit"
 
+
+fixtures = [
+    {"dt": "Role", "filters": [["name", "in", ["Artwork Approver", "Packaging Staff"]]]},
+    {"dt": "Workflow State"},
+    {"dt": "Workflow Action Master"},
+    {"dt": "Workflow", "filters": [["name", "in", ["Branded Label Approval"]]]},
+    {"dt": "Print Format", "filters": [["name", "in", ["Batch Inspection Sheet"]]]},
+    {"dt": "Custom DocPerm", "filters": [["role", "in", ["Artwork Approver", "Packaging Staff"]]]},
+    {"dt": "Notification", "filters": [["subject", "in", ["Inspection Wastage Alert {{doc.name}}"]]]},
+
+
+]
+doc_events={
+    "Branded Label Request":{
+            "on_update":"seravelle_app.seravelle.branded_label_request.create_label_item"
+        },
+    "Sales Order":{
+    "validate":"seravelle_app.seravelle.margin_guard.validate_margin",
+    "before_submit":"seravelle_app.seravelle.sales_order.validate_branded_label"
+    },
+    "Stock Entry":{
+        "before_submit":"seravelle_app.seravelle.curing.check_curing"
+    },
+    "Batch":{
+        "validate":"seravelle_app.seravelle.curing.set_ready_date"
+    },
+    "Work Order":{
+        "validate":"seravelle_app.seravelle.work_order.replace_branded_label"
+
+    },
+     "Quality Inspection": {
+        "validate": "seravelle_app.seravelle.quality.validate_quality",
+        "before_submit": "seravelle_app.seravelle.quality.before_submit_inspection",
+   }
+   
+
+    
+}
+scheduler_events={
+    "daily":["seravelle_app.seravelle.curing.notify_ready_batches"]
+    
+    }
+
+doctype_list_js = {
+    "Batch": "public/js/batch_list.js"
+}
+
+doctype_js={
+    "Quality Inspection":"public/js/quality_inspection.js"
+}
+
 # Apps
 # ------------------
 

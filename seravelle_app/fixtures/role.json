@@ -1,0 +1,28 @@
+[
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-12-11 12:29:37.035182",
+  "name": "Packaging Staff",
+  "restrict_to_domain": null,
+  "role_name": "Packaging Staff",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-12-11 12:29:37.041947",
+  "name": "Artwork Approver",
+  "restrict_to_domain": null,
+  "role_name": "Artwork Approver",
+  "two_factor_auth": 0
+ }
+]

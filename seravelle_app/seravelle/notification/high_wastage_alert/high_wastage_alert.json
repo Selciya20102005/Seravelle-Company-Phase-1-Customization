@@ -1,0 +1,33 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "condition": "",
+ "condition_type": "Python",
+ "creation": "2026-12-12 10:55:46.245423",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Quality Inspection",
+ "enabled": 1,
+ "event": "Submit",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "<h3>High wastage on batch</h3>\n\n<p>Wastage is <b>{{ doc.custom_product_wastage_ }}%</b>, above the 20% target.</p>\n\n<ul>\n<li>Item: {{ doc.item_code }}</li>\n<li>Inspected: {{ doc.custom_inspected_qty }}</li>\n<li>Rejected: {{ doc.custom_rejected_qty }}</li>\n</ul>\n\n<p>Inspection: {{ doc.name }}</p>\n",
+ "message_type": "Markdown",
+ "minutes_offset": 0,
+ "modified": "2026-12-12 16:30:04.033357",
+ "modified_by": "Administrator",
+ "module": "seravelle",
+ "name": "High Wastage Alert",
+ "notification_type": "Alert",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_role": "Manufacturing Manager"
+  }
+ ],
+ "send_system_notification": 1,
+ "send_to_all_assignees": 0,
+ "subject": "Inspection Wastage Alert {{doc.name}}"
+}

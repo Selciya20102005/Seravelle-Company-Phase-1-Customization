@@ -1,0 +1,112 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "field:label_text",
+ "creation": "2026-12-12 10:23:41.504483",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "customer",
+  "label_text",
+  "artwork",
+  "customer_confirmation",
+  "workflow_state",
+  "generic_label_item",
+  "label_item"
+ ],
+ "fields": [
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "label_text",
+   "fieldtype": "Data",
+   "label": "Label Text",
+   "unique": 1
+  },
+  {
+   "fieldname": "artwork",
+   "fieldtype": "Attach Image",
+   "label": "Artwork"
+  },
+  {
+   "fieldname": "customer_confirmation",
+   "fieldtype": "Attach",
+   "label": "Customer Confirmation"
+  },
+  {
+   "fieldname": "workflow_state",
+   "fieldtype": "Select",
+   "label": "Workflow State",
+   "options": "Draft\nProof Sent\nChange Requested\nApproved"
+  },
+  {
+   "fieldname": "generic_label_item",
+   "fieldtype": "Link",
+   "label": "Generic Label Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "label_item",
+   "fieldtype": "Link",
+   "label": "Label Item",
+   "options": "Item"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-12 15:26:17.980122",
+ "modified_by": "Administrator",
+ "module": "seravelle",
+ "name": "Branded Label Request",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Customer",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
