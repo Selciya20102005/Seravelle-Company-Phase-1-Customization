@@ -10,7 +10,7 @@ fixtures = [
     {"dt": "Role", "filters": [["name", "in", ["Artwork Approver", "Packaging Staff"]]]},
     {"dt": "Workflow State"},
     {"dt": "Workflow Action Master"},
-    {"dt": "Workflow", "filters": [["name", "in", ["Branded Label Approval"]]]},
+    {"dt": "Workflow", "filters": [["name", "in", ["Branded Label Request"]]]},
     {"dt": "Print Format", "filters": [["name", "in", ["Batch Inspection Sheet"]]]},
     {"dt": "Custom DocPerm", "filters": [["role", "in", ["Artwork Approver", "Packaging Staff"]]]},
     {"dt": "Notification", "filters": [["subject", "in", ["Inspection Wastage Alert {{doc.name}}"]]]},
